@@ -16,7 +16,8 @@ function alwaysHungry(arr) {
     }
 }
 
-alwaysHungry(['food', '1', 'abc', 'hungry', 'food'])
+alwaysHungry(['food', '1', 'abc', 'hungry', 'food']);
+alwaysHungry([ '1', 'abc', 'hungry',]);
 
 /*
 2- High Pass Filter
@@ -35,10 +36,12 @@ function highPass(arr, cutoff) {
 }
 
 console.log(highPass([3, 5, 6, 8, -6], 5))
+console.log(highPass([3, "A", 6, 8, -6], 5))
 
 /*
 3- Better than average
-When provided with an array of numbers, determine how many numbers in the array are greater than the average of the numbers in the array.
+When provided with an array of numbers, determine how many numbers in the array are
+greater than the average of the numbers in the array.
 */
 function betterThanAverage(arr) {
     let sum = 0;
@@ -48,7 +51,8 @@ function betterThanAverage(arr) {
     }
 
     avg = sum / arr.length;
-
+    console.log("avg= "+avg);
+    
     return arr.filter((el) => {
         return el > avg
     });
@@ -86,4 +90,4 @@ function fibonacciArray(n) {
     return fibArr;
 }
 
-console.log(fibonacciArray(10))
+console.log(fibonacciArray(6))
